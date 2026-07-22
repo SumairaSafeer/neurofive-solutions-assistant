@@ -13,8 +13,6 @@ A fast, production-style customer support chatbot powered by Cerebras' high-spee
 ## Overview
 This project implements an AI-powered customer support chatbot that leverages **Cerebras Cloud's** ultra-fast inference engine running **Llama 3.3-70B** to deliver near-instant, high-quality responses. The chatbot is wrapped in a lightweight **Gradio** interface for ease of use and is made publicly accessible through **ngrok**, making it simple to demo or share without dedicated hosting infrastructure.
 
-The project was developed as part of the **Generative AI & Prompt Engineering internship at NeuroFive Solutions**.
-
 ## Features
 - ⚡ **Fast inference** using Cerebras' Llama 3.3-70B model.
 - 💬 **Chat history management** for coherent, multi-turn conversations.

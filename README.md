@@ -45,7 +45,6 @@ pip install gradio cerebras-cloud-sdk pyngrok
 ```
 
 ### 2. Set Your API Keys
-
 ```python
 import os
 
@@ -70,13 +69,11 @@ ai-customer-support-chatbot/
 
 ## Configuration
 The chatbot can be customized by adjusting a few key parameters in `app.py`:
-
 - **System prompt** — defines the assistant's tone, scope, and support-domain behavior.
 - **Model parameters** — temperature, max tokens, and top-p for response style and length.
 - **Chat history length** — how many prior turns are retained for context.
 
 ## Roadmap
-
 - [ ] Add support for retrieval-augmented responses (RAG) using a company knowledge base
 - [ ] Persist chat sessions across reloads
 - [ ] Add analytics/logging for common customer queries
@@ -87,7 +84,9 @@ The chatbot can be customized by adjusting a few key parameters in `app.py`:
 Computer Engineer
 
 **Internship:** NeuroFive Solutions — Generative AI & Prompt Engineering
+
 **LinkedIn:** [linkedin.com/in/sumaira-safeer-948804418](https://www.linkedin.com/in/sumaira-safeer-948804418/)
+
 **GitHub:** [github.com/SumairaSafeer](https://github.com/SumairaSafeer)
 
 ## License

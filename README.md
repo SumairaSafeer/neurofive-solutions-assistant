@@ -67,15 +67,15 @@ ai-customer-support-chatbot/
 
 ## Configuration
 The chatbot can be customized by adjusting a few key parameters in `app.py`:
-- **System prompt** — defines the assistant's tone, scope, and support-domain behavior.
-- **Model parameters** — temperature, max tokens, and top-p for response style and length.
-- **Chat history length** — how many prior turns are retained for context.
+- **System prompt** defines the assistant's tone, scope, and support-domain behavior.
+- **Model parameters** temperature, max tokens, and top-p for response style and length.
+- **Chat history length** how many prior turns are retained for context.
 
 ## Roadmap
-- [ ] Add support for retrieval-augmented responses (RAG) using a company knowledge base
-- [ ] Persist chat sessions across reloads
-- [ ] Add analytics/logging for common customer queries
-- [ ] Deploy to a persistent hosting platform (e.g., Hugging Face Spaces) instead of ngrok
+- [ ] Add support for retrieval-augmented responses (RAG) using a company knowledge base.
+- [ ] Persist chat sessions across reloads.
+- [ ] Add analytics/logging for common customer queries.
+- [ ] Deploy to a persistent hosting platform (e.g., Hugging Face Spaces) instead of ngrok.
 
 ## Author
 **Sumaira Safeer**

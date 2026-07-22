@@ -1,8 +1,6 @@
-# Neurofive Solutions Support Assistant
 **AI Customer Support Chatbot** built with **Cerebras Cloud** + **Gradio**
 
 Sumaira Safeer
-
 Computer Engineer
 
 
@@ -28,3 +26,8 @@ Computer Engineer
 pip install gradio cerebras-cloud-sdk pyngrok.
 
 
+## 👩‍💻 Author
+**Sumaira Safeer**
+**Computer Engineer**
+**Internship:** NeuroFive Solutions — Generative AI & Prompt Engineering
+[LinkedIn](https://www.linkedin.com/in/sumaira-safeer-948804418/)
